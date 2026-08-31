@@ -2,3 +2,4 @@ flask
 flask-cors
 AWSIoTPythonSDK
 boto3
+gunicorn
