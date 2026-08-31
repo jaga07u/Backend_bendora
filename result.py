@@ -1,6 +1,6 @@
 from flask import jsonify
 import json
-
+latest_result={"message":"message not yet"}
 def message_callback(client, userdata, message):
     global latest_result
     payload = message.payload.decode()

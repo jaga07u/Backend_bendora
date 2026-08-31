@@ -8,7 +8,6 @@ from result import message_callback
 app=get_app()
 mqtt_client = get_mqtt_client()
 mqtt_client.connect()
-latest_result={"message":"message not yet"}
 
 # Subscribe to Lambda result topic
 mqtt_client.subscribe("iot/sensor/result", 1, message_callback)
